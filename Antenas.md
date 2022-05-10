@@ -1,6 +1,6 @@
 # **Antenas**
 
-Se ha realizado la simulación en el programa Feko de las siguientes antenas:
+Se ha realizado la simulación en el programa _Feko_ de las siguientes antenas:
 - Yagi-Uda
 - Cross Yagi-Uda
 - QFH
